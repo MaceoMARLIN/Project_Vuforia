@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<QCARConfig>
+  <Tracking>
+    <ImageTarget name="white_dragon" size="0.059000 0.085996" />
+    <ImageTarget name="dark_magician_girl" size="0.059000 0.085996" />
+    <ImageTarget name="dark_magician" size="0.059000 0.085996" />
+  </Tracking>
+</QCARConfig>
